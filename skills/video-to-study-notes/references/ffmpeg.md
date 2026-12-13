@@ -1,6 +1,6 @@
 # Frame extraction with FFmpeg
 
-Pre-existing screenshots are optional. When the source video is available, use FFmpeg to extract the frames needed for the lesson. Use FFprobe to inspect the source stream, dimensions, timing, and frame rate.
+Prefer direct inspection of the video file when the model and host support native video input. Use FFmpeg to export illustrations, check fine visual details and exact frame times, or inspect short sequences when native video input is unavailable or insufficient. Pre-existing screenshots are optional, and extraction is not a prerequisite for native viewing. Use FFprobe to inspect the source stream, dimensions, timing, and frame rate.
 
 - Extract from the highest-quality available source at its native resolution. Prefer PNG for retained evidence, especially text and diagrams, to avoid additional lossy image compression. Extraction cannot recover detail missing from the recording.
 - Use reduced-size contact sheets for navigation, then inspect selected frames at full resolution.
